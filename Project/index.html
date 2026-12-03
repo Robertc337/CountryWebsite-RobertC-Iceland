@@ -1,52 +1,43 @@
 <!DOCTYPE html>
-<!-- WD Lesson 2.6: 
-     How can we create a website?
-     How can we add CSS to a web page? -->
 
-<!-- Resources 
-     https://slickplan.com/blog/types-of-website-structure 
-     https://www.w3schools.com/css/css_website_layout.asp
-     https://www.w3schools.com/css/default.asp 
-     https://www.w3schools.com/css/css_howto.asp
--->
 <html>
   <head>
-    <title>WD Lesson 2.6 Practical</title>
+    <title>Iceland Country Project</title>
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
     <style>
-      /* Challenge 6: Using internal styling,  change the color of the web page.
-      /* Further challenges are located in style.css  */
 
   body{
-    background-color: goldenrod;
+    background-color: rgb(176, 223, 245);
   }
 
-      /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
-                       Modify the heading in the banner container appropriately to match the topic of the web page.
-                       Modify the image included to match the topic of the web page.
-                     Provide an appropriate paragraph to the main container to match the topic of the web page.*/
       
     </style>
   </head>
   <body>
-    <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+   <div class="title">Iceland</div>
 <nav>
   <a href="index.html">Homepage</a>
-  <a href="html.html">HTML</a>
-  <a href="css.html">CSS</a>
-  <a href="js.html">JS</a>
+  <a href="food.html">Traditional Foods</a>
+  <a href="culture.html">Culture</a>
+  <a href="history.html">History</a>
 </nav>
-    <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
-<div class="banner">Web Development</div>
-    <div class="main">
-      <!-- Challenge 3: Add the image of webicons.png-->
-       <img src="webicons.png" style="height: 200px;">
-      <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
-      
-      <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
-<p>Web development is the process of designing, developing and maintaining websites and web apps.[1] Web development encompasses several different fields, most commonly referring to the programming of websites. Front-end development is the act of developing the user interface and client-side code, while back-end development focuses on the infrastructure behind a website, mainly server-side code.</p>
-    </div>
+  <div class="welcome">
+    Welcome to Iceland, a captivating Nordic island nation where dramatic volcanic landscapes, geothermal hot springs, and massive glaciers come together. Situated in the North Atlantic Ocean just south of the Arctic Circle, this "Land of Fire and Ice" offers a unique blend of raw natural beauty and a modern, welcoming culture centered around its vibrant coastal capital, Reykjavik. Whether you are drawn by the allure of cascading waterfalls, the glow of the Northern Lights, or a rich heritage rooted in Norse history, Iceland promises an unforgettable journey at every turn.
+</div>
+    <li>Iceland Overview
+    <ol>
+      • Location & Population. Situated in the North Atlantic Ocean just south of the Arctic Circle, Iceland is a sparsely populated Nordic island nation covering about 40,000 square miles. It is home to roughly 390,000 residents, with over two-thirds of the population living in and around the coastal capital of Reykjavik, leaving the rugged interior highlands largely uninhabited.</ol>
+    <ol>
+      • Language & Society. The official language is Icelandic, a North Germanic language so closely related to Old Norse that modern speakers can still read medieval sagas with relative ease. Today, the nation operates as a parliamentary republic and is globally recognized for its high quality of life, strong social welfare system, and top rankings in gender equality and peacefulness.</ol>
+    <ol>
+      • Climate & Landscape. Despite its chilly name and northern latitude, the warming currents of the Gulf Stream keep coastal temperatures relatively mild year-round. Sitting directly on the Mid-Atlantic Ridge, the island features a dramatic, constantly shifting landscape of active volcanoes, black sand beaches, geothermal hot springs, and massive glaciers like Vatnajökull.
+</ol>
+    </li>
+  </div>
+<div id="image">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2YfJfWd3e7ZpcusnXzxuBNYfK0j2KUhTZhZ_c85ZZZA&s=10">
+</div>
 
-  </body>
+</body>
 </html>

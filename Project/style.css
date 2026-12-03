@@ -1,5 +1,7 @@
+
 nav{
-  padding:5px
+  text-align: center;
+  padding:10px
 }
 nav a{
   color:black;
@@ -9,26 +11,40 @@ nav a{
   text-align:center;
 }
 
-/* Challenge 7: Make the font for all elements Arial */
+
 *{
-  font-family:Arial ;
+  font-family: 'Franklin Gothic Medium';
 }
 
-/* Challenge 8: Remove the underline for all hyperlinks */
 a:link {
   text-decoration: none;
 }
-/* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
+
 nav a:hover {
   border-bottom: 2px solid black;
+  font-size: 22px;
+  font-style: italic;
+  background-color: rgba(255, 255, 255, 0.178);
 }
-/* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
-.banner {
-  background-color: blue;
-  color: white;
-}
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
-.main {
+
+.welcome{
+  padding: 50px;
   font-size: 20px;
-  color: blue;
+  text-align: center;
+}
+
+#text{
+  flex-direction: column;
+  font-size: 20px
+}
+
+.title{
+  text-align: center;
+  font-size: 60px;
+  font-family: 'Franklin Gothic Medium';
+  background-color: rgb(145, 229, 255);
+}
+
+#images{
+
 }
