@@ -42,9 +42,26 @@ nav a:hover {
   text-align: center;
   font-size: 60px;
   font-family: 'Franklin Gothic Medium';
-  background-color: rgb(145, 229, 255);
+  background-color: rgba(145, 229, 255, 0.582);
 }
 
-#images{
+.container{
+      display:flex;
+   }
 
+
+ #footer{      
+      background-color: rgba(145, 229, 255, 0.582);
+      justify-content: center;
+      align-items: center;
+  }
+
+
+.center{
+  align-items: center;
+  justify-content: center;
+}
+
+li{
+  font-size: 20px;
 }
