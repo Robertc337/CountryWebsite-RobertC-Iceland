@@ -27,6 +27,18 @@ nav a:hover {
   background-color: rgba(255, 255, 255, 0.178);
 }
 
+#links{
+  padding:50px;
+}
+
+.container{
+  display: flex;
+}
+
+.column{
+  flex-direction: column;
+}
+
 .welcome{
   padding: 50px;
   font-size: 20px;
