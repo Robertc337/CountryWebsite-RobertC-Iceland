@@ -57,11 +57,6 @@ nav a:hover {
   background-color: rgba(145, 229, 255, 0.582);
 }
 
-.container{
-      display:flex;
-   }
-
-
  #footer{      
       background-color: rgba(145, 229, 255, 0.582);
       justify-content: center;
