@@ -1,74 +1,67 @@
 
 nav{
   text-align: center;
-  padding:10px
+  padding:10px;
+
 }
 nav a{
+  background-color: aliceblue;
+  border-radius: 10px;
   color:black;
   margin:0 10px 0 10px;
   display:inline-block;
   width:16%;
   text-align:center;
 }
-
-
 *{
   font-family: 'Franklin Gothic Medium';
 }
-
 a:link {
   text-decoration: none;
 }
-
 nav a:hover {
   border-bottom: 2px solid black;
   font-size: 22px;
   font-style: italic;
-  background-color: rgba(255, 255, 255, 0.178);
+  background-color: rgb(199, 238, 243);
 }
-
 #links{
   padding:50px;
 }
-
 .container{
   display: flex;
 }
-
 .column{
   flex-direction: column;
 }
-
 .welcome{
   padding: 50px;
   font-size: 20px;
   text-align: center;
 }
-
 #text{
   flex-direction: column;
   font-size: 20px
 }
-
 .title{
   text-align: center;
   font-size: 60px;
   font-family: 'Franklin Gothic Medium';
   background-color: rgba(116, 219, 250, 0.582);
 }
-
  #footer{      
       background-color: rgba(145, 229, 255, 0.582);
       justify-content: center;
       align-items: center;
   }
-
-
 .center{
   align-items: center;
   justify-content: center;
 }
-
 li{
   font-size: 20px;
+}
+.navbar{
+  flex: 1;
+  border-radius: 10px;
 }
